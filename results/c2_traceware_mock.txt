@@ -1,0 +1,40 @@
+========================================================================
+TRACEWARE WIRING TEST (mock of the documented contract)
+========================================================================
+
+1. request shape matches the kit's documented example
+  PASS  decision PASS is returned and text kept
+  PASS  has id, sessionId, userId, output
+  PASS  merchant_id passed in metadata
+  PASS  observation is a SPAN named add_to_basket
+  PASS  attributes carry product_id / name / quantity / price / result
+  PASS  quantity and price are strings as documented
+
+2. each decision is handled correctly
+  PASS  PASS       -> replaced=False, replacement still true
+  PASS  WARN       -> replaced=False, replacement still true
+  PASS  REGENERATE -> replaced=True, replacement still true
+  PASS  BLOCK      -> replaced=True, replacement still true
+
+3. a BLOCK never makes the message illegal or empty
+  PASS  replacement is non-empty
+  PASS  replacement prints no product name
+
+4. an exhausted budget stops calling and degrades silently
+  PASS  only one call made against a budget of one
+  PASS  second review returns SKIP
+
+5. a dead endpoint opens the breaker and never raises
+  PASS  no exception, text preserved
+  PASS  breaker opened after two failures
+  PASS  third call skipped, not attempted
+
+6. no credential means no network call at all
+  PASS  SKIP without a key
+  PASS  zero calls attempted
+
+7. a full negotiation still scores identically with the verifier attached (BLOCK)
+  PASS  score unchanged with TraceWare attached (BLOCK): 50.44 vs 50.44
+  PASS  zero violations in both (0, 0)
+
+ALL PASS

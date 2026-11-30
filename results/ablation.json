@@ -1,0 +1,74 @@
+[
+ {
+  "name": "full system (shipping config)",
+  "score": 44.16769432060588,
+  "accuracy": 1.0,
+  "wrong": 0,
+  "earliness": 0.0779060164545425,
+  "searches": 1.2533333333333334,
+  "wasted": 0.25333333333333335
+ },
+ {
+  "name": "no closed-tail rule (commit on any unique survivor)",
+  "score": 40.8528646304713,
+  "accuracy": 1.0,
+  "wrong": 18,
+  "earliness": 0.13943663273007734,
+  "searches": 1.7566666666666666,
+  "wasted": 0.7566666666666667
+ },
+ {
+  "name": "no in-request search cache (re-search every time)",
+  "score": 44.16769432060588,
+  "accuracy": 1.0,
+  "wrong": 0,
+  "earliness": 0.0779060164545425,
+  "searches": 1.2533333333333334,
+  "wasted": 0.25333333333333335
+ },
+ {
+  "name": "search every word, no budget",
+  "score": 35.23623302678088,
+  "accuracy": 1.0,
+  "wrong": 21,
+  "earliness": 0.16582610600190353,
+  "searches": 4.8566666666666665,
+  "wasted": 3.8566666666666665
+ },
+ {
+  "name": "commit at 4 filters only",
+  "score": 44.16769432060588,
+  "accuracy": 1.0,
+  "wrong": 0,
+  "earliness": 0.0779060164545425,
+  "searches": 1.2533333333333334,
+  "wasted": 0.25333333333333335
+ },
+ {
+  "name": "commit at 5 filters only (conservative)",
+  "score": 41.587912898038084,
+  "accuracy": 1.0,
+  "wrong": 0,
+  "earliness": 0.03490965941174583,
+  "searches": 1.2533333333333334,
+  "wasted": 0.25333333333333335
+ },
+ {
+  "name": "search budget 1",
+  "score": 43.542510904390035,
+  "accuracy": 1.0,
+  "wrong": 0,
+  "earliness": 0.06748629285094489,
+  "searches": 1.2533333333333334,
+  "wasted": 0.25333333333333335
+ },
+ {
+  "name": "search budget 3",
+  "score": 44.16769432060588,
+  "accuracy": 1.0,
+  "wrong": 0,
+  "earliness": 0.0779060164545425,
+  "searches": 1.2533333333333334,
+  "wasted": 0.25333333333333335
+ }
+]

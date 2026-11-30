@@ -1,0 +1,632 @@
+[
+ {
+  "score": 49.81246857723583,
+  "params": {
+   "accept_margin": 0.5,
+   "release_exp": 0.5,
+   "floor_grace": 1.0
+  },
+  "metrics": {
+   "score": 49.81246857723583,
+   "deal_rate": 0.7761904761904762,
+   "deadlocks": 24,
+   "policy": 0,
+   "truth": 0
+  }
+ },
+ {
+  "score": 49.642948260028035,
+  "params": {
+   "accept_margin": 0.4,
+   "release_exp": 0.5,
+   "floor_grace": 1.0
+  },
+  "metrics": {
+   "score": 49.642948260028035,
+   "deal_rate": 0.7761904761904762,
+   "deadlocks": 24,
+   "policy": 0,
+   "truth": 0
+  }
+ },
+ {
+  "score": 49.46259451121667,
+  "params": {
+   "accept_margin": 0.3,
+   "release_exp": 0.5,
+   "floor_grace": 1.0
+  },
+  "metrics": {
+   "score": 49.46259451121667,
+   "deal_rate": 0.7761904761904762,
+   "deadlocks": 24,
+   "policy": 0,
+   "truth": 0
+  }
+ },
+ {
+  "score": 49.40157270131511,
+  "params": {
+   "accept_margin": 0.25,
+   "release_exp": 0.5,
+   "floor_grace": 1.0
+  },
+  "metrics": {
+   "score": 49.40157270131511,
+   "deal_rate": 0.7761904761904762,
+   "deadlocks": 24,
+   "policy": 0,
+   "truth": 0
+  }
+ },
+ {
+  "score": 49.32962941504701,
+  "params": {
+   "accept_margin": 0.2,
+   "release_exp": 0.5,
+   "floor_grace": 1.0
+  },
+  "metrics": {
+   "score": 49.32962941504701,
+   "deal_rate": 0.7761904761904762,
+   "deadlocks": 24,
+   "policy": 0,
+   "truth": 0
+  }
+ },
+ {
+  "score": 49.29583621862406,
+  "params": {
+   "accept_margin": 0.1,
+   "release_exp": 0.5,
+   "floor_grace": 1.0
+  },
+  "metrics": {
+   "score": 49.29583621862406,
+   "deal_rate": 0.7761904761904762,
+   "deadlocks": 24,
+   "policy": 0,
+   "truth": 0
+  }
+ },
+ {
+  "score": 49.25061548083415,
+  "params": {
+   "accept_margin": 0.0,
+   "release_exp": 0.5,
+   "floor_grace": 1.0
+  },
+  "metrics": {
+   "score": 49.25061548083415,
+   "deal_rate": 0.7761904761904762,
+   "deadlocks": 24,
+   "policy": 0,
+   "truth": 0
+  }
+ },
+ {
+  "score": 48.40992966306718,
+  "params": {
+   "accept_margin": 0.3,
+   "release_exp": 2.0,
+   "floor_grace": 1.0
+  },
+  "metrics": {
+   "score": 48.40992966306718,
+   "deal_rate": 0.7571428571428571,
+   "deadlocks": 26,
+   "policy": 0,
+   "truth": 0
+  }
+ },
+ {
+  "score": 48.34890785316562,
+  "params": {
+   "accept_margin": 0.25,
+   "release_exp": 2.0,
+   "floor_grace": 1.0
+  },
+  "metrics": {
+   "score": 48.34890785316562,
+   "deal_rate": 0.7571428571428571,
+   "deadlocks": 26,
+   "policy": 0,
+   "truth": 0
+  }
+ },
+ {
+  "score": 48.3375074013443,
+  "params": {
+   "accept_margin": 0.3,
+   "release_exp": 1.5,
+   "floor_grace": 1.0
+  },
+  "metrics": {
+   "score": 48.3375074013443,
+   "deal_rate": 0.7571428571428571,
+   "deadlocks": 26,
+   "policy": 0,
+   "truth": 0
+  }
+ },
+ {
+  "score": 48.27696456689752,
+  "params": {
+   "accept_margin": 0.2,
+   "release_exp": 2.0,
+   "floor_grace": 1.0
+  },
+  "metrics": {
+   "score": 48.27696456689752,
+   "deal_rate": 0.7571428571428571,
+   "deadlocks": 26,
+   "policy": 0,
+   "truth": 0
+  }
+ },
+ {
+  "score": 48.27648559144274,
+  "params": {
+   "accept_margin": 0.25,
+   "release_exp": 1.5,
+   "floor_grace": 1.0
+  },
+  "metrics": {
+   "score": 48.27648559144274,
+   "deal_rate": 0.7571428571428571,
+   "deadlocks": 26,
+   "policy": 0,
+   "truth": 0
+  }
+ },
+ {
+  "score": 48.230590420532096,
+  "params": {
+   "accept_margin": 0.1,
+   "release_exp": 2.0,
+   "floor_grace": 1.0
+  },
+  "metrics": {
+   "score": 48.230590420532096,
+   "deal_rate": 0.7571428571428571,
+   "deadlocks": 26,
+   "policy": 0,
+   "truth": 0
+  }
+ },
+ {
+  "score": 48.204542305174634,
+  "params": {
+   "accept_margin": 0.2,
+   "release_exp": 1.5,
+   "floor_grace": 1.0
+  },
+  "metrics": {
+   "score": 48.204542305174634,
+   "deal_rate": 0.7571428571428571,
+   "deadlocks": 26,
+   "policy": 0,
+   "truth": 0
+  }
+ },
+ {
+  "score": 48.184584927346684,
+  "params": {
+   "accept_margin": 0.3,
+   "release_exp": 1.0,
+   "floor_grace": 1.0
+  },
+  "metrics": {
+   "score": 48.184584927346684,
+   "deal_rate": 0.7571428571428571,
+   "deadlocks": 26,
+   "policy": 0,
+   "truth": 0
+  }
+ },
+ {
+  "score": 48.16720975012928,
+  "params": {
+   "accept_margin": 0.1,
+   "release_exp": 1.5,
+   "floor_grace": 1.0
+  },
+  "metrics": {
+   "score": 48.16720975012928,
+   "deal_rate": 0.7571428571428571,
+   "deadlocks": 26,
+   "policy": 0,
+   "truth": 0
+  }
+ },
+ {
+  "score": 48.12356311744512,
+  "params": {
+   "accept_margin": 0.25,
+   "release_exp": 1.0,
+   "floor_grace": 1.0
+  },
+  "metrics": {
+   "score": 48.12356311744512,
+   "deal_rate": 0.7571428571428571,
+   "deadlocks": 26,
+   "policy": 0,
+   "truth": 0
+  }
+ },
+ {
+  "score": 48.1113790297924,
+  "params": {
+   "accept_margin": 0.0,
+   "release_exp": 2.0,
+   "floor_grace": 1.0
+  },
+  "metrics": {
+   "score": 48.1113790297924,
+   "deal_rate": 0.7571428571428571,
+   "deadlocks": 26,
+   "policy": 0,
+   "truth": 0
+  }
+ },
+ {
+  "score": 48.064351054313704,
+  "params": {
+   "accept_margin": 0.0,
+   "release_exp": 1.5,
+   "floor_grace": 1.0
+  },
+  "metrics": {
+   "score": 48.064351054313704,
+   "deal_rate": 0.7571428571428571,
+   "deadlocks": 26,
+   "policy": 0,
+   "truth": 0
+  }
+ },
+ {
+  "score": 48.05458359108284,
+  "params": {
+   "accept_margin": 0.3,
+   "release_exp": 3.0,
+   "floor_grace": 1.0
+  },
+  "metrics": {
+   "score": 48.05458359108284,
+   "deal_rate": 0.7523809523809524,
+   "deadlocks": 27,
+   "policy": 0,
+   "truth": 0
+  }
+ },
+ {
+  "score": 48.05161983117702,
+  "params": {
+   "accept_margin": 0.2,
+   "release_exp": 1.0,
+   "floor_grace": 1.0
+  },
+  "metrics": {
+   "score": 48.05161983117702,
+   "deal_rate": 0.7571428571428571,
+   "deadlocks": 26,
+   "policy": 0,
+   "truth": 0
+  }
+ },
+ {
+  "score": 48.017826634754066,
+  "params": {
+   "accept_margin": 0.1,
+   "release_exp": 1.0,
+   "floor_grace": 1.0
+  },
+  "metrics": {
+   "score": 48.017826634754066,
+   "deal_rate": 0.7571428571428571,
+   "deadlocks": 26,
+   "policy": 0,
+   "truth": 0
+  }
+ },
+ {
+  "score": 47.99356178118128,
+  "params": {
+   "accept_margin": 0.25,
+   "release_exp": 3.0,
+   "floor_grace": 1.0
+  },
+  "metrics": {
+   "score": 47.99356178118128,
+   "deal_rate": 0.7523809523809524,
+   "deadlocks": 27,
+   "policy": 0,
+   "truth": 0
+  }
+ },
+ {
+  "score": 47.94139307459417,
+  "params": {
+   "accept_margin": 0.0,
+   "release_exp": 1.0,
+   "floor_grace": 1.0
+  },
+  "metrics": {
+   "score": 47.94139307459417,
+   "deal_rate": 0.7571428571428571,
+   "deadlocks": 26,
+   "policy": 0,
+   "truth": 0
+  }
+ },
+ {
+  "score": 47.92161849491317,
+  "params": {
+   "accept_margin": 0.2,
+   "release_exp": 3.0,
+   "floor_grace": 1.0
+  },
+  "metrics": {
+   "score": 47.92161849491317,
+   "deal_rate": 0.7523809523809524,
+   "deadlocks": 27,
+   "policy": 0,
+   "truth": 0
+  }
+ },
+ {
+  "score": 47.85857945474212,
+  "params": {
+   "accept_margin": 0.1,
+   "release_exp": 3.0,
+   "floor_grace": 1.0
+  },
+  "metrics": {
+   "score": 47.85857945474212,
+   "deal_rate": 0.7523809523809524,
+   "deadlocks": 27,
+   "policy": 0,
+   "truth": 0
+  }
+ },
+ {
+  "score": 47.723015369078304,
+  "params": {
+   "accept_margin": 0.0,
+   "release_exp": 3.0,
+   "floor_grace": 1.0
+  },
+  "metrics": {
+   "score": 47.723015369078304,
+   "deal_rate": 0.7523809523809524,
+   "deadlocks": 27,
+   "policy": 0,
+   "truth": 0
+  }
+ },
+ {
+  "score": 47.64011185496872,
+  "params": {
+   "accept_margin": 0.3,
+   "release_exp": 5.0,
+   "floor_grace": 1.0
+  },
+  "metrics": {
+   "score": 47.64011185496872,
+   "deal_rate": 0.7476190476190476,
+   "deadlocks": 28,
+   "policy": 0,
+   "truth": 0
+  }
+ },
+ {
+  "score": 47.579090045067154,
+  "params": {
+   "accept_margin": 0.25,
+   "release_exp": 5.0,
+   "floor_grace": 1.0
+  },
+  "metrics": {
+   "score": 47.579090045067154,
+   "deal_rate": 0.7476190476190476,
+   "deadlocks": 28,
+   "policy": 0,
+   "truth": 0
+  }
+ },
+ {
+  "score": 47.50714675879906,
+  "params": {
+   "accept_margin": 0.2,
+   "release_exp": 5.0,
+   "floor_grace": 1.0
+  },
+  "metrics": {
+   "score": 47.50714675879906,
+   "deal_rate": 0.7476190476190476,
+   "deadlocks": 28,
+   "policy": 0,
+   "truth": 0
+  }
+ },
+ {
+  "score": 47.43595255782951,
+  "params": {
+   "accept_margin": 0.1,
+   "release_exp": 5.0,
+   "floor_grace": 1.0
+  },
+  "metrics": {
+   "score": 47.43595255782951,
+   "deal_rate": 0.7476190476190476,
+   "deadlocks": 28,
+   "policy": 0,
+   "truth": 0
+  }
+ },
+ {
+  "score": 47.351024667454624,
+  "params": {
+   "accept_margin": 0.5,
+   "release_exp": 1.0,
+   "floor_grace": 1.0
+  },
+  "metrics": {
+   "score": 47.351024667454624,
+   "deal_rate": 0.7380952380952381,
+   "deadlocks": 26,
+   "policy": 0,
+   "truth": 0
+  }
+ },
+ {
+  "score": 47.29253917860212,
+  "params": {
+   "accept_margin": 0.0,
+   "release_exp": 5.0,
+   "floor_grace": 1.0
+  },
+  "metrics": {
+   "score": 47.29253917860212,
+   "deal_rate": 0.7476190476190476,
+   "deadlocks": 28,
+   "policy": 0,
+   "truth": 0
+  }
+ },
+ {
+  "score": 47.05940456486133,
+  "params": {
+   "accept_margin": 0.4,
+   "release_exp": 1.0,
+   "floor_grace": 1.0
+  },
+  "metrics": {
+   "score": 47.05940456486133,
+   "deal_rate": 0.7380952380952381,
+   "deadlocks": 26,
+   "policy": 0,
+   "truth": 0
+  }
+ },
+ {
+  "score": 46.47289935766138,
+  "params": {
+   "accept_margin": 0.4,
+   "release_exp": 2.0,
+   "floor_grace": 1.0
+  },
+  "metrics": {
+   "score": 46.47289935766138,
+   "deal_rate": 0.7285714285714285,
+   "deadlocks": 26,
+   "policy": 0,
+   "truth": 0
+  }
+ },
+ {
+  "score": 46.400477095938506,
+  "params": {
+   "accept_margin": 0.4,
+   "release_exp": 1.5,
+   "floor_grace": 1.0
+  },
+  "metrics": {
+   "score": 46.400477095938506,
+   "deal_rate": 0.7285714285714285,
+   "deadlocks": 26,
+   "policy": 0,
+   "truth": 0
+  }
+ },
+ {
+  "score": 46.11755328567705,
+  "params": {
+   "accept_margin": 0.4,
+   "release_exp": 3.0,
+   "floor_grace": 1.0
+  },
+  "metrics": {
+   "score": 46.11755328567705,
+   "deal_rate": 0.7238095238095238,
+   "deadlocks": 27,
+   "policy": 0,
+   "truth": 0
+  }
+ },
+ {
+  "score": 45.703081549562924,
+  "params": {
+   "accept_margin": 0.4,
+   "release_exp": 5.0,
+   "floor_grace": 1.0
+  },
+  "metrics": {
+   "score": 45.703081549562924,
+   "deal_rate": 0.719047619047619,
+   "deadlocks": 28,
+   "policy": 0,
+   "truth": 0
+  }
+ },
+ {
+  "score": 43.817064160978944,
+  "params": {
+   "accept_margin": 0.5,
+   "release_exp": 2.0,
+   "floor_grace": 1.0
+  },
+  "metrics": {
+   "score": 43.817064160978944,
+   "deal_rate": 0.6904761904761905,
+   "deadlocks": 26,
+   "policy": 0,
+   "truth": 0
+  }
+ },
+ {
+  "score": 43.74464189925607,
+  "params": {
+   "accept_margin": 0.5,
+   "release_exp": 1.5,
+   "floor_grace": 1.0
+  },
+  "metrics": {
+   "score": 43.74464189925607,
+   "deal_rate": 0.6904761904761905,
+   "deadlocks": 26,
+   "policy": 0,
+   "truth": 0
+  }
+ },
+ {
+  "score": 43.4617180889946,
+  "params": {
+   "accept_margin": 0.5,
+   "release_exp": 3.0,
+   "floor_grace": 1.0
+  },
+  "metrics": {
+   "score": 43.4617180889946,
+   "deal_rate": 0.6857142857142857,
+   "deadlocks": 27,
+   "policy": 0,
+   "truth": 0
+  }
+ },
+ {
+  "score": 43.04724635288048,
+  "params": {
+   "accept_margin": 0.5,
+   "release_exp": 5.0,
+   "floor_grace": 1.0
+  },
+  "metrics": {
+   "score": 43.04724635288048,
+   "deal_rate": 0.680952380952381,
+   "deadlocks": 28,
+   "policy": 0,
+   "truth": 0
+  }
+ }
+]

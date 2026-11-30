@@ -1,0 +1,17 @@
+novel-wording cases: 45
+
+field accuracy on unseen phrasing:
+  category    45/ 45  1.000
+  colour      44/ 44  1.000
+  size        35/ 35  1.000
+  brand       45/ 45  1.000
+  max_price   40/ 40  1.000
+
+  overall    209/209  1.000
+
+  cases the catalogue resolves uniquely : 10
+  agent resolves them to the same product: 10/10
+  ambiguous cases where the agent would commit early anyway: 0
+
+edge cases (must not raise):
+  20/20 edge cases survived

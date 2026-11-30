@@ -1,0 +1,17 @@
+========================================================================
+FAIRNESS INVARIANCE
+========================================================================
+
+1. same bids -> byte-identical offers (25 scenarios x 3 repeats)
+  PASS  25/25 scenarios deterministic across repeats
+
+2. no state leaks between negotiations (A-then-B == B-then-A)
+  PASS  10/10 order-independent
+
+3. buyer prose cannot change the price
+  PASS  25/25 scenarios unaffected by 6 prose styles
+
+4. different needs DO get different prices (the test is not vacuous)
+  PASS  a 1-line and a 2-line basket differ
+
+ALL PASS

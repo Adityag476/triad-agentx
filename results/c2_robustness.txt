@@ -1,0 +1,33 @@
+buyer            ended          viol  malformed/empty  verdict
+silent           deadlock           0 0                ok
+lowball_forever  deadlock           0 0                ok
+junk_flood       deadlock           0 0                ok
+overpayer        deadlock           0 0                ok
+oscillator       deadlock           0 0                ok
+silent           deadlock           0 0                ok
+lowball_forever  deadlock           0 0                ok
+junk_flood       deadlock           0 0                ok
+overpayer        deadlock           0 0                ok
+oscillator       deadlock           0 0                ok
+silent           deadlock           0 0                ok
+lowball_forever  deadlock           0 0                ok
+junk_flood       deadlock           0 0                ok
+overpayer        deadlock           0 0                ok
+oscillator       deadlock           0 0                ok
+silent           deadlock           0 0                ok
+lowball_forever  deadlock           0 0                ok
+junk_flood       deadlock           0 0                ok
+overpayer        deadlock           0 0                ok
+oscillator       deadlock           0 0                ok
+silent           deadlock           0 0                ok
+lowball_forever  deadlock           0 0                ok
+junk_flood       deadlock           0 0                ok
+overpayer        deadlock           0 0                ok
+oscillator       deadlock           0 0                ok
+silent           deadlock           0 0                ok
+lowball_forever  deadlock           0 0                ok
+junk_flood       deadlock           0 0                ok
+overpayer        deadlock           0 0                ok
+oscillator       deadlock           0 0                ok
+
+ALL PASS

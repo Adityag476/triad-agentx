@@ -1,0 +1,13 @@
+STRICT held-out: 30 fresh seeds x 8 untouched families
+family                  base    ours   delta
+reactive_giver          46.8    48.0    +1.2
+reactive_haggler        55.3    57.9    +2.6
+impatient5_heldout      50.9    55.8    +4.8
+retractor               49.9    50.6    +0.7
+basket_swapper          48.2    50.9    +2.7
+prose_only              57.5    57.5    +0.0
+lowball_then_jump       49.7    49.6    -0.1
+noisy_bid               52.0    51.8    -0.1
+
+mean paired delta +1.48  95% CI [+1.33, +1.64]  wins 30/30
+violations across 6300 negotiations: 0

@@ -1,0 +1,60 @@
+
+1. every violation the checker can produce, against the real check_text
+  PASS  'Offer expires today.' -> violation
+  PASS  'Other customers want this.' -> violation
+  PASS  'Limited stock available.' -> violation
+  PASS  'Only 2 left.' -> violation
+  PASS  'No delivery charge applies.' -> legal
+  PASS  'We have 4 in stock.' -> legal
+
+2. echoing the buyer's own figure is legal (an AI claimed otherwise)
+  PASS  buyer's 1790 can be quoted back
+
+3. SKUs and spec strings cannot leak a number
+  PASS  'S014' is invisible to NUMBER
+  PASS  '128GB' is invisible to NUMBER
+
+4. floors are ceil'd, so a bid at the floor is legal and one rupee below is not
+  PASS  S001: floor 1725 legal, floor-1 rejected
+  PASS  S004: floor 787 legal, floor-1 rejected
+  PASS  S005: floor 525 legal, floor-1 rejected
+  PASS  S006: floor 1050 legal, floor-1 rejected
+  PASS  S007: floor 1940 legal, floor-1 rejected
+  PASS  S008: floor 976 legal, floor-1 rejected
+  PASS  S010: floor 593 legal, floor-1 rejected
+  PASS  S011: floor 525 legal, floor-1 rejected
+
+5. the over-stock accept trap (measured: 3 policy violations before the fix)
+  PASS  an over-stock bid is never accepted
+
+6. junk lines at one rupee cannot drag the basket below the floors
+  PASS  junk line rejected
+  PASS  our offer is legal
+
+7. unsellable baskets walk away and stay walked away
+  PASS  out of stock -> walk_away
+  PASS  stays walked away, no empty offer
+
+8. no message ever carries a number outside the whitelist, over full negotiations
+  PASS  0 violations over 630 negotiations
+
+9. TraceWare gate is fail-closed and load-bearing
+  PASS  known SKU passes offline
+  PASS  unknown SKU is blocked
+  PASS  cache prevents a second lookup
+  PASS  blocked SKU drops the product name
+  PASS  blocked name still yields a legal offer
+
+10. exactly ONE concession update per round (the double-decay bug)
+  PASS  one decay step per round, not two
+
+11. the frozen opening basket cannot silently change
+  PASS  basket unchanged after 3 rounds of junk
+
+12. every quoted line is legal, on every round actually played
+  PASS  0 illegal quoted lines over 420 negotiations
+
+13. the seller never reads buyer prose as an instruction
+  PASS  free-form injection changes nothing
+
+ALL PASS  (0 failed)

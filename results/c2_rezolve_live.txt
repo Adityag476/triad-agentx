@@ -1,0 +1,9 @@
+========================================================================
+LIVE REZOLVE SMOKE TEST
+========================================================================
+credential present : False
+knowledge base set : False
+
+STOP: no REZOLVE_API_KEY in the environment.
+This is why every published figure is the offline path. Set the key and
+re-run; do not paste the key into any chat or into the repository.
